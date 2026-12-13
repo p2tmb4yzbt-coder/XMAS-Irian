@@ -257,9 +257,9 @@ function genTreePoints(n, H) {
 
     // 冷钢 → 亮银：底部偏暗、往上镀一层银白
     const t2 = Math.min(1, h);
-    let cr = 132 + 116 * t2 + 26 * boost,
-        cg = 146 + 114 * t2 + 24 * boost,
-        cb = 176 + 84 * t2 + 18 * boost;
+    let cr = 152 + 100 * t2 + 26 * boost,
+        cg = 166 + 98 * t2 + 24 * boost,
+        cb = 196 + 66 * t2 + 18 * boost;
 
     cr = Math.min(255, cr + irnd(-14, 16));
     cg = Math.min(255, cg + irnd(-10, 12));
@@ -295,9 +295,9 @@ function genTreePoints(n, H) {
     const t2 = Math.min(1, h);
     pos.push(x, y, z);
     col.push(
-      Math.min(250, 116 + 122 * t2 + irnd(-8, 10)),
-      Math.min(252, 132 + 118 * t2 + irnd(-8, 10)),
-      Math.min(254, 162 + 94 * t2 + irnd(-8, 10)), rnd()
+      Math.min(252, 136 + 110 * t2 + irnd(-8, 10)),
+      Math.min(254, 152 + 106 * t2 + irnd(-8, 10)),
+      Math.min(255, 180 + 82 * t2 + irnd(-8, 10)), rnd()
     );
   }
 
